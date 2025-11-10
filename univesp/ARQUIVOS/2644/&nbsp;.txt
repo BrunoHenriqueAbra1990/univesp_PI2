@@ -1,0 +1,275 @@
+<script src="js/custom.js?v=<?= time(); ?>"></script>
+
+$idInserido = mysqli_insert_id($con);
+
+echo mysqli_error($con);
+
+logMsgBD( "$sql", 'info' );
+
+window.history.go(-1);
+
+<?php echo implode("/",array_reverse(explode("-", $row['data_deslocamento'])));?>
+
+select id_obras_faturamentos, n_documento, cod_empresa, valor_nf,  valor_recebido , (valor_nf - valor_recebido) as resultado
+from obras_faturamentos where eh_grupo = '0'
+and (not((cod_carteira = '54') or (cod_carteira = '55') or (cod_carteira = '58') or (cod_carteira = '59') or (cod_carteira = '14'))
+or cod_carteira is null ) and excluido = '0' 
+
+
+$registro =  mysqli_error($con);
+if(!empty($registro)){
+	$pagina = "arquivo_folha.php-insert_folha_pagamento";
+	include_once "../../../../Email/email_erros.php";
+
+	echo("<script language=\"javascript\">");
+	echo("alert('Erro, não foi possível editar o registro!!!');");
+	echo("location.href=history.go(-1);';");
+	echo("</script>");
+
+	echo "<script>
+		alert('Erro, não foi possível incluir o registro!!!');
+		location.href=history.go(-1);
+	</script>";
+}
+
+
+
+update TABELA_A a inner join TABELA_B b on a.ID_A = b.ID_B set a.CAMPO1 = [VALOR], a.CAMPO2 = [VALOR], a.CAMPO3 = [VALOR] WHERE b.CAMPO_TABELA_B = [VALOR]
+
+$tres = substr($cnpj, 2, 3);
+
+	
+$verifica = "	";
+$resultado = mysqli_query($con, $verifica);
+$row = mysqli_fetch_assoc($resultado);
+if ($row > 0){
+	$ = $row[''];
+}
+
+
+$sql_empresa = "";
+$resultado_empresa = mysqli_query($con_, $sql_empresa);
+if($resultado_empresa->num_rows){
+	$row_empresa = mysqli_fetch_assoc($resultado_empresa);
+	$ 	= $row_empresa[''];
+}
+
+
+	$sql = $con_obras->prepare("SELECT * FROM obras_juntada_materiais WHERE hash = ? ");
+	$sql->bind_param("s", $ID);
+	$sql->execute();
+	$resultado = $sql->get_result();
+	if ($resultado->num_rows > 0) {
+		while ($row = $resultado->fetch_assoc()) {
+			$fk_id_entrada_nota = $row['fk_id_entrada_nota'];
+		}
+	}
+	$sql->close();
+
+
+	
+var idRegistro = document.getElementById("idRegistro").value;
+	
+document.getElementById("id_adicionar").value = idRegistro;
+	
+
+
+	$sql_cidade = $con_obras->prepare("SELECT nome_municipio FROM cidades_ibge  WHERE cod_ibge = ?");
+	$sql_cidade->bind_param("i", $cod_municipio_serv_prestado);
+	$sql_cidade->execute();
+	$resultado = $sql_cidade->get_result();
+	if($row_cidade = $resultado->fetch_assoc()) {
+		$nome_cidade	= $row_cidade['nome_municipio'];
+	}
+	else{
+		$nome_cidade	= "";
+	}
+	$sql_cidade->close();
+
+	
+$result = "";
+$resultado = mysqli_query($con_softline, $result);
+if(mysqli_num_rows($resultado) > 0) {
+    while ($row = mysqli_fetch_assoc($resultado)) {
+       $   = $row[''];
+    }
+} else {
+
+}
+	
+	
+	implode('/',array_reverse(explode('-',$dados['data_emissao'])))
+	number_format( $dados['valor_pagar'], 2, ',', '.')
+	
+	
+	function buscarNome($con, $fk_id_funcionario) {
+		$sql_cidade = $con->prepare("SELECT nome FROM usuarios WHERE id_usuario = ?");
+		$sql_cidade->bind_param("i", $fk_id_funcionario);
+		$sql_cidade->execute();
+		$resultado = $sql_cidade->get_result();
+		$nome = ($row_cidade = $resultado->fetch_assoc()) ? $row_cidade['nome'] : "";
+		$sql_cidade->close();
+		return $nome;
+	}
+	
+		
+		$sql_update = "UPDATE  SET  = '$' WHERE  = '$' ";  
+		$query_update = $con_soft_web->query($sql_update);
+
+
+	
+<div class="col-md-2" id="divDonoCheque">
+    <label for="cpf_cnpj_cheque" class="obrigatorio">CPF/CNPJ Dono do Cheque </label>
+    <input type="" class="form-control "  name="cpf_cnpj_cheque" id="cpf_cnpj_cheque" placeholder="" onkeyup='mascaraMutuario(this,cpfCnpj)' maxLength="18" />
+    
+    <script type='text/javascript'>
+        function mascaraMutuario(o,f){
+            v_obj=o
+            v_fun=f
+            setTimeout('execmascara()',1)
+        }
+         
+        function execmascara(){
+            v_obj.value=v_fun(v_obj.value)
+        }
+         
+        function cpfCnpj(v){
+         
+            //Remove tudo o que não é dígito
+            v=v.replace(/\D/g,"")
+         
+            if (v.length <= 11) { //CPF
+                //Coloca um ponto entre o terceiro e o quarto dígitos
+                v=v.replace(/(\d{3})(\d)/,"$1.$2")
+         
+                //Coloca um ponto entre o terceiro e o quarto dígitos
+                //de novo (para o segundo bloco de números)
+                v=v.replace(/(\d{3})(\d)/,"$1.$2")
+         
+                //Coloca um hífen entre o terceiro e o quarto dígitos
+                v=v.replace(/(\d{3})(\d{1,2})$/,"$1-$2")
+                
+                // Validar CPF
+                if (validarCPF(v)) {
+                    return v;
+                }
+            } else { //CNPJ
+                //Coloca ponto entre o segundo e o terceiro dígitos
+                v=v.replace(/^(\d{2})(\d)/,"$1.$2")
+         
+                //Coloca ponto entre o quinto e o sexto dígitos
+                v=v.replace(/^(\d{2})\.(\d{3})(\d)/,"$1.$2.$3")
+         
+                //Coloca uma barra entre o oitavo e o nono dígitos
+                v=v.replace(/\.(\d{3})(\d)/,".$1/$2") 
+         
+                //Coloca um hífen depois do bloco de quatro dígitos
+                v=v.replace(/(\d{4})(\d)/,"$1-$2")
+
+                // Validar CNPJ
+                if (validarCNPJ(v)) {
+                    return v;
+                }
+            }
+            return v; // Retorna o valor original se não for válido
+        }
+        
+        // Funções de validação de CPF e CNPJ
+        function validarCPF(cpf) {
+            cpf = cpf.replace(/[^\d]+/g, '');
+
+            // Verifica se o CPF tem 11 dígitos
+            if (cpf.length !== 11) return false;
+
+            // Verifica se todos os dígitos são iguais
+            if (/^(\d)\1{10}$/.test(cpf)) return false;
+
+            // Valida o primeiro dígito verificador
+            let sum = 0;
+            for (let i = 0; i < 9; i++) sum += parseInt(cpf.charAt(i)) * (10 - i);
+            let remainder = 11 - (sum % 11);
+            if (remainder === 10 || remainder === 11) remainder = 0;
+            if (remainder !== parseInt(cpf.charAt(9))) return false;
+
+            // Valida o segundo dígito verificador
+            sum = 0;
+            for (let i = 0; i < 10; i++) sum += parseInt(cpf.charAt(i)) * (11 - i);
+            remainder = 11 - (sum % 11);
+            if (remainder === 10 || remainder === 11) remainder = 0;
+            if (remainder !== parseInt(cpf.charAt(10))) return false;
+
+            return true;
+        }
+
+        function validarCNPJ(cnpj) {
+            cnpj = cnpj.replace(/[^\d]+/g, '');
+
+            // Verifica se o CNPJ tem 14 dígitos
+            if (cnpj.length !== 14) return false;
+
+            // Verifica se todos os dígitos são iguais
+            if (/^(\d)\1{13}$/.test(cnpj)) return false;
+
+            // Valida o primeiro dígito verificador
+            let size = cnpj.length - 2;
+            let numbers = cnpj.substring(0, size);
+            const digits = cnpj.substring(size);
+            let sum = 0;
+            let pos = size - 7;
+            for (let i = size; i >= 1; i--) {
+                sum += numbers.charAt(size - i) * pos--;
+                if (pos < 2) pos = 9;
+            }
+            let remainder = sum % 11 < 2 ? 0 : 11 - (sum % 11);
+            if (remainder !== parseInt(digits.charAt(0))) return false;
+
+            // Valida o segundo dígito verificador
+            size += 1;
+            numbers = cnpj.substring(0, size);
+            sum = 0;
+            pos = size - 7;
+            for (let i = size; i >= 1; i--) {
+                sum += numbers.charAt(size - i) * pos--;
+                if (pos < 2) pos = 9;
+            }
+            remainder = sum % 11 < 2 ? 0 : 11 - (sum % 11);
+            if (remainder !== parseInt(digits.charAt(1))) return false;
+
+            return true;
+        }
+		
+		document.getElementById('cpf_cnpj_cheque').addEventListener('blur', function() {
+			var input = this;
+			var valor = input.value;
+			
+			if (valor.length <= 14) { // Verifica se é um CPF
+				if (validarCPF(valor)) {
+					alert('CPF válido');
+					
+				} else {
+					alert('CPF inválido');
+					
+				}
+			} else { // Verifica se é um CNPJ
+				if (validarCNPJ(valor)) {
+					alert('CNPJ válido');
+					
+				} else {
+					alert('CNPJ inválido');
+					
+				}
+			}
+		});
+    </script>
+</div>
+	
+	
+	
+					$sql = "";
+					$query = $con->query($sql);
+					while ($dado = $query->fetch_assoc()) {
+						$resultados = $dado['Produto'];
+					}
+	
+	
+	

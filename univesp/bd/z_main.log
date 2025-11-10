@@ -1,0 +1,32 @@
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:00:41] [WARNING]: [16704]; [fornecedores]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM fornecedores WHERE id_fornecedor = '16704' ];
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:01:01] [WARNING]: [20034]; [fornecedores]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM fornecedores WHERE id_fornecedor = '20034' ];
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:01:16] [WARNING]: [20075]; [fornecedores]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM fornecedores WHERE id_fornecedor = '20075' ];
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:01:32] [WARNING]: [9057]; [fornecedores]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM fornecedores WHERE id_fornecedor = '9057' ];
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:01:48] [WARNING]: [19825]; [fornecedores]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM fornecedores WHERE id_fornecedor = '19825' ];
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:02:04] [WARNING]: [21061]; [fornecedores]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM fornecedores WHERE id_fornecedor = '21061' ];
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:02:20] [WARNING]: [20454]; [fornecedores]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM fornecedores WHERE id_fornecedor = '20454' ];
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:04:48] [WARNING]: [10736]; [fornecedores]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM fornecedores WHERE id_fornecedor = '10736' ];
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:06:52] [WARNING]: [92236]; [produtos]; [Usuario Teste]; [DELETE]; [DELETOU REGISTRO: DELETE FROM produtos WHERE id_produto = '92236' ];
+[2804:274:ff28:6e61:c1d4:f0b1:f277:6192] [2025-04-26 10:07:55] [WARNING]: [2487]; [fornecedores]; [Usuario Teste]; [DELETE]; [DELETOU REGISTRO: DELETE FROM cotacao WHERE cod_empresa = '1' and cod_cotacao = '243222' ];
+[2804:5b8:611a:9500:f50c:a49e:dae1:7e8b] [2025-05-09 21:12:02] [WARNING]: 
+[2804:274:ff28:6e61:5034:8eff:ee1b:f1b8] [2025-05-14 20:02:14] [WARNING]: [4]; [usuarios]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM usuarios WHERE id_usuario = '4' ];
+[2804:274:ff28:6e61:5034:8eff:ee1b:f1b8] [2025-05-14 20:05:53] [WARNING]: [5]; [usuarios]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM usuarios WHERE id_usuario = '5' ];
+[2804:274:ff28:6e61:5034:8eff:ee1b:f1b8] [2025-05-14 20:56:07] [WARNING]: [22013]; [fornecedores]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM fornecedores WHERE id_fornecedor = '22013' ];
+[2804:274:ff28:6e61:787f:ec28:e048:4a0d] [2025-05-19 19:57:25] [WARNING]: [7]; [usuarios]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM usuarios WHERE id_usuario = '7' ];
+[2804:274:ff28:6e61:787f:ec28:e048:4a0d] [2025-05-19 20:31:03] [WARNING]: [8]; [usuarios]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM usuarios WHERE id_usuario = '8' ];
+[2804:274:ff28:6e61:787f:ec28:e048:4a0d] [2025-05-19 21:51:00] [WARNING]: [9]; [usuarios]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM usuarios WHERE id_usuario = '9' ];
+[2804:274:ff28:6e61:787f:ec28:e048:4a0d] [2025-05-19 22:06:49] [WARNING]: [10]; [usuarios]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM usuarios WHERE id_usuario = '10' ];
+[186.237.229.86] [2025-10-28 13:38:07] [INFO]:  Anexou o ARQUIVO: &nbsp;.txt, no registro ID: 1, em 28/10/2025 13:38. 
+[186.237.229.86] [2025-10-28 13:38:59] [INFO]:  Anexou o ARQUIVO: cachorro com fone de ouvido.avif, no registro ID: 2, em 28/10/2025 13:38. 
+[186.237.229.86] [2025-10-28 13:39:48] [INFO]: 35.687.726/0001-29 Anexou o ARQUIVO: 26800673_1.webp, no registro ID: 3, em 28/10/2025 13:39. 
+[186.237.229.86] [2025-10-29 12:47:40] [WARNING]: [1]; [cotacao_anexos]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM cotacao_anexos WHERE id_cotacao_anexos = '1' ];
+[186.237.229.86] [2025-10-29 12:49:01] [WARNING]: [2]; [cotacao_anexos]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM cotacao_anexos WHERE id_cotacao_anexos = '2' ];
+[186.237.229.86] [2025-10-29 12:51:16] [WARNING]: [3]; [cotacao_anexos]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM cotacao_anexos WHERE id_cotacao_anexos = '3' ];
+[186.237.229.86] [2025-10-29 12:52:37] [INFO]: 35.687.726/0001-29 Anexou o ARQUIVO: Screenshot_1.png, no registro ID: 4, em 29/10/2025 12:52. 
+[186.237.229.86] [2025-10-29 12:52:43] [WARNING]: [4]; [cotacao_anexos]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM cotacao_anexos WHERE id_cotacao_anexos = '4' ];
+[186.237.229.86] [2025-10-29 12:54:06] [INFO]: 35.687.726/0001-29 Anexou o ARQUIVO: Screenshot_1.png, no registro ID: 5, em 29/10/2025 12:54. 
+[186.237.229.86] [2025-10-29 12:54:09] [WARNING]: [5]; [cotacao_anexos]; [Admin]; [DELETE]; [DELETOU REGISTRO: DELETE FROM cotacao_anexos WHERE id_cotacao_anexos = '5' ];
+[2804:274:ff29:6461:6c32:bd79:e56:89d] [2025-11-05 20:50:46] [INFO]: 35.687.726/0001-29 Anexou o ARQUIVO: Screenshot_9.png, no registro ID: 6, em 05/11/2025 20:50. 
+[2804:274:ff29:6461:8c07:4456:4c13:e1ea] [2025-11-08 09:32:57] [INFO]: 35.687.726/0001-29 Anexou o ARQUIVO: Captura de Tela (1).png, no registro ID: 7, em 08/11/2025 09:32. 
+[2804:274:ff29:6461:8c07:4456:4c13:e1ea] [2025-11-08 10:50:20] [INFO]: 35.687.726/0001-29 Anexou o ARQUIVO: Screenshot_9.png, no registro ID: 1, em 08/11/2025 10:50. 
+[2804:274:ff29:6461:8c07:4456:4c13:e1ea] [2025-11-08 10:53:41] [INFO]: 52.420.254/0001-62 Anexou o ARQUIVO: Captura de Tela (1).png, no registro ID: 2, em 08/11/2025 10:53. 

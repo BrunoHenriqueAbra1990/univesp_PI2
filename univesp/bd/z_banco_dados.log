@@ -1,0 +1,27 @@
+[186.237.229.86]; [2025-10-28 13:38:07]; [INFO];  INSERT INTO cotacao_anexos 
+					( fk_id_cotacao, descricao, responsavel, data_hora, cod_empresa, cod_cotacao ) 
+				VALUES ( '2644', '&nbsp;.txt', '35.687.726/0001-29', '2025-10-28 13:38:07', '', '' )
+[186.237.229.86]; [2025-10-28 13:38:59]; [INFO];  INSERT INTO cotacao_anexos 
+					( fk_id_cotacao, descricao, responsavel, data_hora, cod_empresa, cod_cotacao ) 
+				VALUES ( '2644', 'cachorro com fone de ouvido.avif', '35.687.726/0001-29', '2025-10-28 13:38:59', '', '' )
+[186.237.229.86]; [2025-10-28 13:39:48]; [INFO]; 35.687.726/0001-29 INSERT INTO cotacao_anexos 
+					( fk_id_cotacao, descricao, responsavel, data_hora, cod_empresa, cod_cotacao ) 
+				VALUES ( '2644', '26800673_1.webp', '35.687.726/0001-29', '2025-10-28 13:39:48', '', '' )
+[186.237.229.86]; [2025-10-29 12:52:37]; [INFO]; 35.687.726/0001-29 INSERT INTO cotacao_anexos 
+					( fk_id_cotacao, descricao, responsavel, data_hora, cod_empresa, cod_cotacao ) 
+				VALUES ( '2644', 'Screenshot_1.png', '35.687.726/0001-29', '2025-10-29 12:52:37', '', '' )
+[186.237.229.86]; [2025-10-29 12:54:06]; [INFO]; 35.687.726/0001-29 INSERT INTO cotacao_anexos 
+					( fk_id_cotacao, descricao, responsavel, data_hora, cod_empresa, cod_cotacao ) 
+				VALUES ( '2644', 'Screenshot_1.png', '35.687.726/0001-29', '2025-10-29 12:54:06', '', '' )
+[2804:274:ff29:6461:6c32:bd79:e56:89d]; [2025-11-05 20:50:46]; [INFO]; 35.687.726/0001-29 INSERT INTO cotacao_anexos 
+					( fk_id_cotacao, descricao, responsavel, data_hora, cod_empresa, cod_cotacao ) 
+				VALUES ( '2644', 'Screenshot_9.png', '35.687.726/0001-29', '2025-11-05 20:50:46', '', '' )
+[2804:274:ff29:6461:8c07:4456:4c13:e1ea]; [2025-11-08 09:32:57]; [INFO]; 35.687.726/0001-29 INSERT INTO cotacao_anexos 
+					( fk_id_cotacao, descricao, responsavel, data_hora, cod_empresa, cod_cotacao ) 
+				VALUES ( '2637', 'Captura de Tela (1).png', '35.687.726/0001-29', '2025-11-08 09:32:57', '', '' )
+[2804:274:ff29:6461:8c07:4456:4c13:e1ea]; [2025-11-08 10:50:20]; [INFO]; 35.687.726/0001-29 INSERT INTO cotacao_anexos 
+					( fk_id_cotacao, descricao, responsavel, data_hora, cod_empresa, cod_cotacao ) 
+				VALUES ( '2637', 'Screenshot_9.png', '35.687.726/0001-29', '2025-11-08 10:50:20', '', '' )
+[2804:274:ff29:6461:8c07:4456:4c13:e1ea]; [2025-11-08 10:53:41]; [INFO]; 52.420.254/0001-62 INSERT INTO cotacao_anexos 
+					( fk_id_cotacao, descricao, responsavel, data_hora, cod_empresa, cod_cotacao ) 
+				VALUES ( '2637', 'Captura de Tela (1).png', '52.420.254/0001-62', '2025-11-08 10:53:41', '', '' )
